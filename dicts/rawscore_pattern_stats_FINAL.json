@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-22 11:33:59",
+  "generated_at": "2026-12-23 09:59:06",
   "source_db": "/home/runner/work/keirin-db/keirin-db/takusen/data/keirin_data_scored_v2.jsonl",
   "definition": "周長×カント×直線×風向×風速 + 決まり手連動カテゴリ 7パターン",
   "scenes": [
